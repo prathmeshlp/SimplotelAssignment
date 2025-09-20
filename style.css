@@ -1,0 +1,635 @@
+:root {
+  --text-color: #000;
+  --background-color: rgba(253, 102, 102, 0.986);
+  --primary-color: rgba(255, 97, 97, 0.986);
+  --font-family: "Poppins", sans-serif;
+  --font-family-navbar: "Bitter", serif;
+  --spacing-xs: 4px;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --font-size-sm: 1.2rem;
+  --font-size-md: 2rem;
+  --font-size-lg: 3rem;
+  --font-size-xl: 4rem;
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 20px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background: linear-gradient(to right, #fff9c4, #f8bbd0);
+  font-weight: 100;
+  font-style: normal;
+}
+
+header {
+  width: 100%;
+  height: 60px;
+  background-color: var(--background-color);
+  position: relative;
+}
+
+#navbar {
+  width: 80%;
+  height: 100%;
+  margin: 0 auto;
+  font-family: var(--font-family-navbar);
+}
+
+#navbar > ul {
+  width: 100%;
+  height: 100%;
+  list-style: none;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+#navbar > ul > li > a {
+  text-decoration: none;
+  font-size: var(--font-size-sm);
+  font-weight: bold;
+  color: var(--text-color);
+  letter-spacing: 4px;
+  transition: color 0.3s;
+}
+
+#navbar > ul > li > a:hover {
+  color: white;
+}
+
+#navbar > ul > li > img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* Mobile Navbar Styles */
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+#mobile-nav {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--background-color);
+  z-index: 1000;
+  transform: translateY(-100%);
+  transition: transform 0.4s ease-out;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#mobile-nav.active {
+  transform: translateY(0);
+}
+
+#mobile-nav ul {
+  list-style: none;
+  padding: var(--spacing-md) 0;
+}
+
+#mobile-nav ul li {
+  text-align: center;
+  padding: var(--spacing-md) 0;
+}
+
+#mobile-nav ul li a {
+  text-decoration: none;
+  font-family: var(--font-family-navbar);
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--text-color);
+  letter-spacing: 2px;
+  display: block;
+  padding: var(--spacing-sm) 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+#mobile-nav ul li a:hover {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+/* Hide checkbox */
+#nav-toggle {
+  display: none;
+}
+
+main > #page1 {
+  width: 100%;
+  height: calc(100vh - 60px);
+  display: flex;
+  flex-wrap: wrap;
+}
+
+main > #page1 > #hero-section {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-lg);
+}
+
+main > #page1 > #hero-section > #hero-section-content {
+  width: 65%;
+  height: 55%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+  gap: var(--spacing-lg);
+}
+
+main > #page1 > #hero-section > #hero-section-content > h1 {
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: var(--font-size-xl);
+  letter-spacing: 4px;
+  line-height: 1.2;
+}
+
+main > #page1 > #hero-section > #hero-section-content > p {
+  font-weight: 100;
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+}
+
+main > #page1 > #hero-section > #hero-section-content > button {
+  width: 200px;
+  height: 50px;
+  border: none;
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+main > #page1 > #hero-section > #hero-section-content > button:hover {
+  opacity: 0.9;
+}
+
+main > #page1 > #hero-image-section {
+  width: 50%;
+}
+
+main > #page1 > #hero-image-section > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0 0 0 var(--border-radius-lg);
+}
+
+main > #page2 {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+main > #page2 > #restaurents-images {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 100vh;
+  padding: var(--spacing-lg);
+}
+
+main > #page2 > #restaurents-images > #images-section {
+  display: flex;
+  gap: 40px;
+  width: 80%;
+  height: 60%;
+  border-radius: var(--border-radius-lg);
+}
+
+main > #page2 > #restaurents-images > #images-section > #left-images {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+}
+
+main > #page2 > #restaurents-images > #images-section > #right-images {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+main > #page2 > #restaurents-images > #images-section > #left-images > img {
+  object-fit: cover;
+  width: 100%;
+  height: 46%;
+}
+
+main
+  > #page2
+  > #restaurents-images
+  > #images-section
+  > #left-images
+  > .rachel-claire-restaurant {
+  border-radius: var(--border-radius-lg) 0 0 0;
+}
+main
+  > #page2
+  > #restaurents-images
+  > #images-section
+  > #left-images
+  > .eva-bronzini-restaurant {
+  border-radius: 0 0 0 var(--border-radius-lg);
+}
+
+main > #page2 > #restaurents-images > #images-section > #right-images > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 0 var(--border-radius-lg) var(--border-radius-lg) 0;
+}
+
+main > #page2 > #restaurents-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  width: 50%;
+  height: 100vh;
+  padding: var(--spacing-lg);
+}
+
+main > #page2 > #restaurents-details > #details {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 65%;
+  height: 40%;
+  padding: var(--spacing-lg) var(--spacing-xl);
+  background-color: var(--primary-color);
+  border-radius: var(--border-radius-md);
+}
+
+main > #page2 > #restaurents-details > #details > h1 {
+  font-weight: bold;
+  font-size: var(--font-size-lg);
+  letter-spacing: 4px;
+}
+main > #page2 > #restaurents-details > #details > p {
+  font-weight: bold;
+  font-size: var(--font-size-md);
+  letter-spacing: 4px;
+  line-height: 1.2;
+}
+
+main > #page2 > #restaurents-details > #details > #goto-restaurents-button {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+main
+  > #page2
+  > #restaurents-details
+  > #details
+  > #goto-restaurents-button
+  > button {
+  height: 50px;
+  padding: 0 var(--spacing-md);
+  border: none;
+  background-color: transparent;
+  font-size: var(--font-size-sm);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Responsive Styles with min-width and max-width */
+/* For mobiles,tablets and higher screen devices */
+
+@media screen and (min-width: 1200px) {
+  #navbar {
+    width: 70%;
+  }
+
+  #navbar > ul > li > a {
+    font-size: 1.3rem;
+    letter-spacing: 5px;
+  }
+
+  main > #page1 > #hero-section > #hero-section-content {
+    width: 60%;
+    height: 50%;
+    gap: var(--spacing-xl);
+  }
+
+  main > #page1 > #hero-section > #hero-section-content > h1 {
+    font-size: 4.5rem;
+  }
+
+  main > #page1 > #hero-section > #hero-section-content > p {
+    font-size: 1.3rem;
+    line-height: 1.8;
+  }
+
+  main > #page1 > #hero-section > #hero-section-content > button {
+    width: 220px;
+    height: 55px;
+    padding: var(--spacing-sm);
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  main > #page2 > #restaurents-images > #images-section {
+    width: 75%;
+    height: 65%;
+  }
+
+  main > #page2 > #restaurents-details > #details {
+    width: 65%;
+    height: 40%;
+    padding: var(--spacing-lg) var(--spacing-xl);
+
+  }
+
+  main > #page2 > #restaurents-details > #details > h1 {
+    font-size: 3rem;
+  }
+
+  main > #page2 > #restaurents-details > #details > p {
+    font-size: 2.2rem;
+  }
+
+  #navbar > ul > li > a:hover {
+    transform: translateY(-2px);
+    transition: transform 0.3s ease;
+  }
+
+  main > #page1 > #hero-section > #hero-section-content > button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  :root {
+    --font-size-xl: 3.5rem;
+    --font-size-lg: 2.5rem;
+    --font-size-md: 1.8rem;
+  }
+
+  #navbar {
+    width: 90%;
+  }
+
+  main > #page1 > #hero-section > #hero-section-content {
+    width: 75%;
+  }
+
+  main > #page1 > #hero-section > #hero-section-content > button {
+    width: 200px;
+    height: 50px;
+    padding: var(--spacing-sm);
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  main > #page2 > #restaurents-images > #images-section {
+    width: 90%;
+  }
+
+  main > #page2 > #restaurents-details > #details {
+    width: 75%;
+  }
+}
+
+/* For tablets */
+@media screen and (max-width: 992px) {
+  :root {
+    --font-size-xl: 3rem;
+    --font-size-lg: 2.2rem;
+    --font-size-md: 1.6rem;
+    --font-size-sm: 1.1rem;
+  }
+
+  #navbar > ul > li > a {
+    font-size: 1rem;
+    letter-spacing: 2px;
+  }
+
+  main > #page1 > #hero-section > #hero-section-content {
+    width: 85%;
+    height: 60%;
+  }
+
+  main > #page2 > #restaurents-images > #images-section {
+    width: 90%;
+    height: 70%;
+  }
+
+  main > #page2 > #restaurents-details > #details {
+    width: 80%;
+    height: 45%;
+  }
+}
+
+/* For mobile devices */
+@media screen and (max-width: 768px) {
+  .menu-icon {
+    display: block;
+    position: absolute;
+    right: var(--spacing-md);
+    top: var(--spacing-sm);
+    z-index: 1001;
+  }
+
+  .menu-icon img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s;
+  }
+
+  #nav-toggle:checked ~ #mobile-nav {
+    display: block;
+    transform: translateY(0);
+  }
+
+  #nav-toggle:checked ~ header .menu-icon img {
+    transform: rotate(90deg);
+  }
+
+  #mobile-nav {
+    display: block;
+  }
+
+  #navbar > ul > li:not(.menu-icon) {
+    display: none;
+  }
+
+  /* Stack page1 sections vertically */
+  main > #page1 {
+    height: auto;
+    flex-direction: column;
+  }
+
+  main > #page1 > #hero-section,
+  main > #page1 > #hero-image-section {
+    width: 100%;
+  }
+
+  main > #page1 > #hero-section {
+    order: 2;
+    padding: var(--spacing-xl) var(--spacing-lg);
+    height: 60vh;
+  }
+
+  main > #page1 > #hero-image-section {
+    order: 1;
+    height: 40vh;
+  }
+
+  main > #page1 > #hero-image-section > img {
+    border-radius: 0;
+  }
+
+  main > #page1 > #hero-section > #hero-section-content {
+    width: 100%;
+    height: auto;
+    gap: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Stack page2 sections vertically */
+  main > #page2 {
+    flex-direction: column;
+  }
+
+  main > #page2 > #restaurents-images,
+  main > #page2 > #restaurents-details {
+    width: 100%;
+    height: auto;
+    padding: var(--spacing-xl) var(--spacing-lg);
+  }
+
+  main > #page2 > #restaurents-images > #images-section {
+    flex-direction: column;
+    gap: var(--spacing-md);
+    height: auto;
+    width: 100%;
+  }
+
+  main > #page2 > #restaurents-images > #images-section > #left-images,
+  main > #page2 > #restaurents-images > #images-section > #right-images {
+    width: 100%;
+  }
+
+  main
+    > #page2
+    > #restaurents-images
+    > #images-section
+    > #left-images
+    > .rachel-claire-restaurant {
+    border-radius: var(--border-radius-lg) var(--border-radius-lg) 0 0;
+  }
+
+  main
+    > #page2
+    > #restaurents-images
+    > #images-section
+    > #left-images
+    > .eva-bronzini-restaurant {
+    border-radius: 0 0 var(--border-radius-lg) var(--border-radius-lg);
+  }
+
+  main > #page2 > #restaurents-images > #images-section > #right-images > img {
+    border-radius: var(--border-radius-lg);
+    height: auto;
+  }
+
+  main > #page2 > #restaurents-details > #details {
+    width: 100%;
+    height: auto;
+    gap: var(--spacing-lg);
+  }
+}
+
+/* For small mobile devices */
+@media screen and (max-width: 480px) {
+  :root {
+    --font-size-xl: 2.5rem;
+    --font-size-lg: 2rem;
+    --font-size-md: 1.5rem;
+    --font-size-sm: 1rem;
+    --spacing-xl: 2rem;
+    --spacing-lg: 1.5rem;
+    --spacing-md: 1rem;
+  }
+
+  #navbar {
+    width: 100%;
+    padding: 0 var(--spacing-md);
+  }
+
+  main > #page1 > #hero-section {
+    padding: var(--spacing-lg);
+    height: auto;
+  }
+
+  main > #page1 > #hero-section > #hero-section-content > button {
+    width: 100%;
+    max-width: 100px;
+    border-radius: var(--border-radius-md);
+  }
+
+  main > #page2 > #restaurents-images,
+  main > #page2 > #restaurents-details {
+    padding: var(--spacing-lg);
+  }
+
+  main > #page2 > #restaurents-details > #details {
+    padding: var(--spacing-lg);
+  }
+
+  #mobile-nav ul li a {
+    font-size: 1.2rem;
+  }
+}
+
+/* Prevent text overflow */
+h1,
+h2,
+h3,
+p {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+/* Ensure images don't stretch or pixelate */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
