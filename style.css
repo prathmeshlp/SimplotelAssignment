@@ -597,8 +597,11 @@ main
     height: auto;
   }
 
+  main > #page1 > #hero-section > #hero-section-content > h1 {
+    font-size: var(--font-size-md);
+  }
+
   main > #page1 > #hero-section > #hero-section-content > button {
-    width: 100%;
     max-width: 100px;
     border-radius: var(--border-radius-md);
   }
